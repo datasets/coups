@@ -1,7 +1,7 @@
 {
   "name": "coups",
   "title": "Coups d'État Worldwide since 1950: Every Attempt, Successful and Failed",
-  "description": "Every coup attempt in the world since 1950, about 500, with date, country and whether it succeeded, from Jonathan Powell and Clayton Thyne's widely used list. Coups had become rare after the Cold War, but the 2020s have already seen 13 successful ones, more than in the whole of the 2010s, and 11 of them were in Africa.",
+  "description": "Every coup attempt in the world since 1950, about 500, with date, country and whether it succeeded, from Jonathan Powell and Clayton Thyne's widely used list. Successful coups had become rare after the Cold War, but the 2020s have already seen 13, more than in the whole of the 2010s, and 11 of them were in Africa.",
   "status": "structured",
   "version": "2026.12.0",
   "keywords": [
@@ -19,7 +19,7 @@
   "licenses": [
     {
       "name": "CC-BY-4.0",
-      "title": "Package licence chosen by the publisher. The source states no licence; the list is a free public download of facts (dates and outcomes of events), and the authors ask that it be cited as Powell, Jonathan M. and Clayton L. Thyne (2011), Global instances of coups from 1950 to 2010: A new dataset, Journal of Peace Research 48(2): 249-259.",
+      "title": "Package licence chosen by the publisher. The source states no licence; the list is a free public download of facts (dates and outcomes of events), and the authors' standard citation is Powell, Jonathan M. and Clayton L. Thyne (2011), Global instances of coups from 1950 to 2010: A new dataset, Journal of Peace Research 48(2): 249-259.",
       "path": "https://jonathanmpowell.com/coups/"
     }
   ],
