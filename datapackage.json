@@ -1,0 +1,240 @@
+{
+  "name": "coups",
+  "title": "Coups d'État Worldwide since 1950: Every Attempt, Successful and Failed",
+  "description": "Every coup attempt in the world since 1950, about 500, with date, country and whether it succeeded, from Jonathan Powell and Clayton Thyne's widely used list. Coups had become rare after the Cold War, but the 2020s have already seen 13 successful ones, more than in the whole of the 2010s, and 11 of them were in Africa.",
+  "status": "structured",
+  "version": "2026.12.0",
+  "keywords": [
+    "coups",
+    "coup d'etat",
+    "military coups",
+    "failed coups",
+    "Sahel",
+    "Africa coups",
+    "political instability",
+    "Powell and Thyne",
+    "democracy",
+    "political science"
+  ],
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Package licence chosen by the publisher. The source states no licence; the list is a free public download of facts (dates and outcomes of events), and the authors ask that it be cited as Powell, Jonathan M. and Clayton L. Thyne (2011), Global instances of coups from 1950 to 2010: A new dataset, Journal of Peace Research 48(2): 249-259.",
+      "path": "https://jonathanmpowell.com/coups/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Jonathan Powell and Clayton Thyne, Global Instances of Coups, 1950-Present: list of coups by country (version V2026.08.29)",
+      "path": "https://jonathanmpowell.com/wp-content/uploads/2026/08/pt_20260829.csv",
+      "version": "V2026.08.29, retrieved 2026-12-19, sha256 1e8f933b22f4b9a77d0ba5eb59bf0d8158adcaab27746adcf345195be87a9012"
+    },
+    {
+      "title": "Powell and Thyne (2011), Global instances of coups from 1950 to 2010: A new dataset, Journal of Peace Research 48(2): 249-259",
+      "path": "https://doi.org/10.1177/0022343310397436"
+    },
+    {
+      "title": "Coup data landing page (definitions, archive of versions)",
+      "path": "https://jonathanmpowell.com/coups/"
+    }
+  ],
+  "upkeep": {
+    "mode": "frozen",
+    "snapshot": "2026-12-19"
+  },
+  "resources": [
+    {
+      "name": "coups",
+      "path": "data/coups.csv",
+      "title": "Every coup attempt, one row per attempt",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "date",
+          "country"
+        ],
+        "fields": [
+          {
+            "name": "date",
+            "type": "date",
+            "description": "Date of the attempt."
+          },
+          {
+            "name": "year",
+            "type": "year",
+            "description": "Year of the attempt."
+          },
+          {
+            "name": "country",
+            "type": "string",
+            "description": "Country, as the authors name it."
+          },
+          {
+            "name": "cow_code",
+            "type": "integer",
+            "description": "Correlates of War state code."
+          },
+          {
+            "name": "region",
+            "type": "string",
+            "description": "Region from the Correlates of War code: Americas, Europe, Africa, Middle East (includes Egypt and Turkey), Asia and Oceania.",
+            "constraints": {
+              "enum": [
+                "Americas",
+                "Europe",
+                "Africa",
+                "Middle East",
+                "Asia and Oceania"
+              ]
+            }
+          },
+          {
+            "name": "outcome",
+            "type": "string",
+            "description": "successful (the plotters held power for at least seven days) or failed.",
+            "constraints": {
+              "enum": [
+                "successful",
+                "failed"
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "annual",
+      "path": "data/annual.csv",
+      "title": "Successful and failed coup attempts, one row per year",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "year"
+        ],
+        "fields": [
+          {
+            "name": "year",
+            "type": "year",
+            "description": "Calendar year."
+          },
+          {
+            "name": "successful",
+            "type": "integer",
+            "description": "Successful coups."
+          },
+          {
+            "name": "failed",
+            "type": "integer",
+            "description": "Failed coup attempts."
+          },
+          {
+            "name": "attempts",
+            "type": "integer",
+            "description": "All coup attempts."
+          }
+        ]
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "coups-by-decade",
+      "title": "The 2020s have already had 13 successful coups, more than the whole of the 2010s",
+      "description": "Coup attempts worldwide by decade, successful and failed, 1950s to the 2020s (2020s: January 2020 to August 2026).",
+      "resources": [
+        "coups"
+      ],
+      "specType": "vega-lite",
+      "spec": {
+        "width": "container",
+        "height": 320,
+        "transform": [
+          {
+            "calculate": "floor(toNumber(datum.year)/10)*10",
+            "as": "d"
+          },
+          {
+            "calculate": "datum.d == 2020 ? '2020s*' : toString(datum.d) + 's'",
+            "as": "Decade"
+          },
+          {
+            "calculate": "datum.outcome == 'successful' ? 'Successful' : 'Failed'",
+            "as": "Outcome"
+          },
+          {
+            "aggregate": [
+              {
+                "op": "count",
+                "as": "n"
+              }
+            ],
+            "groupby": [
+              "Decade",
+              "Outcome"
+            ]
+          }
+        ],
+        "mark": {
+          "type": "bar"
+        },
+        "encoding": {
+          "x": {
+            "field": "Decade",
+            "type": "ordinal",
+            "axis": {
+              "title": null,
+              "labelAngle": 0
+            }
+          },
+          "y": {
+            "field": "n",
+            "type": "quantitative",
+            "axis": {
+              "title": "Coup attempts"
+            }
+          },
+          "color": {
+            "field": "Outcome",
+            "type": "nominal",
+            "title": null,
+            "sort": [
+              "Successful",
+              "Failed"
+            ],
+            "scale": {
+              "domain": [
+                "Successful",
+                "Failed"
+              ],
+              "range": [
+                "#b91c1c",
+                "#d1d5db"
+              ]
+            }
+          },
+          "order": {
+            "field": "Outcome",
+            "sort": "descending"
+          },
+          "tooltip": [
+            {
+              "field": "Decade",
+              "type": "ordinal"
+            },
+            {
+              "field": "Outcome",
+              "type": "nominal"
+            },
+            {
+              "field": "n",
+              "type": "quantitative",
+              "title": "Attempts"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

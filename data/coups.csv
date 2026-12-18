@@ -1,0 +1,498 @@
+date,year,country,cow_code,region,outcome
+1950-05-10,1950,Haiti,41,Americas,successful
+1950-07-22,1950,Bolivia,145,Americas,failed
+1951-05-09,1951,Panama,95,Americas,successful
+1951-05-16,1951,Bolivia,145,Americas,successful
+1951-06-29,1951,Thailand,800,Asia and Oceania,failed
+1951-09-28,1951,Argentina,160,Americas,failed
+1951-11-29,1951,Syria,652,Middle East,successful
+1951-11-29,1951,Thailand,800,Asia and Oceania,successful
+1952-03-03,1952,Ecuador,130,Americas,failed
+1952-03-10,1952,Cuba,40,Americas,successful
+1952-04-09,1952,Bolivia,145,Americas,successful
+1952-07-23,1952,Egypt,651,Middle East,successful
+1952-09-29,1952,Venezuela,101,Americas,failed
+1953-01-06,1953,Bolivia,145,Americas,failed
+1953-06-13,1953,Colombia,100,Americas,successful
+1953-08-13,1953,Iran,630,Middle East,successful
+1954-02-25,1954,Syria,652,Middle East,successful
+1954-02-27,1954,Egypt,651,Middle East,successful
+1954-05-05,1954,Paraguay,150,Americas,successful
+1954-06-29,1954,Guatemala,90,Americas,successful
+1954-08-10,1954,Peru,135,Americas,failed
+1954-12-23,1954,Ecuador,130,Americas,failed
+1955-01-20,1955,Guatemala,90,Americas,failed
+1955-04-02,1955,Yemen Arab Republic; N. Yemen,678,Middle East,failed
+1955-06-16,1955,Argentina,160,Americas,failed
+1955-09-16,1955,Argentina,160,Americas,successful
+1955-11-11,1955,Brazil,140,Americas,successful
+1955-11-13,1955,Argentina,160,Americas,successful
+1955-12-21,1955,Paraguay,150,Americas,failed
+1956-02-16,1956,Peru,135,Americas,failed
+1956-06-09,1956,Argentina,160,Americas,failed
+1956-08-01,1956,Honduras,91,Americas,failed
+1956-08-07,1956,Ecuador,130,Americas,failed
+1956-10-21,1956,Honduras,91,Americas,successful
+1956-12-12,1956,Haiti,41,Americas,successful
+1957-04-02,1957,Haiti,41,Americas,successful
+1957-04-13,1957,Jordan,663,Middle East,failed
+1957-05-10,1957,Colombia,100,Americas,successful
+1957-05-21,1957,Haiti,41,Americas,successful
+1957-06-14,1957,Haiti,41,Americas,successful
+1957-09-05,1957,Cuba,40,Americas,failed
+1957-09-16,1957,Thailand,800,Asia and Oceania,successful
+1957-10-24,1957,Guatemala,90,Americas,successful
+1958-01-01,1958,Venezuela,101,Americas,failed
+1958-05-02,1958,Colombia,100,Americas,failed
+1958-07-01,1958,Jordan,663,Middle East,failed
+1958-07-14,1958,Iraq,645,Middle East,successful
+1958-07-22,1958,Venezuela,101,Americas,failed
+1958-09-07,1958,Venezuela,101,Americas,failed
+1958-09-26,1958,Myanmar,775,Asia and Oceania,successful
+1958-10-20,1958,Thailand,800,Asia and Oceania,successful
+1958-10-21,1958,Bolivia,145,Americas,failed
+1958-10-27,1958,Pakistan,770,Asia and Oceania,successful
+1958-11-17,1958,Sudan,625,Africa,successful
+1959-03-07,1959,Iraq,645,Middle East,failed
+1959-04-19,1959,Bolivia,145,Americas,failed
+1959-05-21,1959,Sudan,625,Africa,failed
+1959-07-12,1959,Honduras,91,Americas,failed
+1959-11-09,1959,Sudan,625,Africa,failed
+1959-12-03,1959,Brazil,140,Americas,failed
+1960-03-19,1960,Bolivia,145,Americas,failed
+1960-05-27,1960,Turkey,640,Middle East,successful
+1960-06-13,1960,Argentina,160,Americas,failed
+1960-08-09,1960,Laos,812,Asia and Oceania,successful
+1960-09-12,1960,Venezuela,101,Americas,failed
+1960-09-14,1960,Democratic Republic of the Congo,490,Africa,successful
+1960-10-26,1960,El Salvador,92,Americas,successful
+1960-11-11,1960,Republic of Vietnam,817,Asia and Oceania,failed
+1960-11-13,1960,Guatemala,90,Americas,failed
+1960-11-30,1960,Argentina,160,Americas,failed
+1960-12-08,1960,Laos,812,Asia and Oceania,successful
+1960-12-14,1960,Ethiopia,530,Africa,failed
+1961-01-25,1961,El Salvador,92,Americas,successful
+1961-02-20,1961,Venezuela,101,Americas,failed
+1961-05-16,1961,South Korea,732,Asia and Oceania,successful
+1961-06-26,1961,Venezuela,101,Americas,failed
+1961-08-11,1961,Argentina,160,Americas,failed
+1961-09-28,1961,Syria,652,Middle East,successful
+1961-10-11,1961,Colombia,100,Americas,failed
+1961-11-08,1961,Ecuador,130,Americas,successful
+1961-12-10,1961,Somalia,520,Africa,failed
+1961-12-14,1961,Ethiopia,530,Africa,failed
+1961-12-31,1961,Lebanon,660,Middle East,failed
+1962-01-01,1962,Portugal,235,Europe,failed
+1962-01-16,1962,Dominican Republic,42,Americas,failed
+1962-02-22,1962,Turkey,640,Middle East,failed
+1962-03-02,1962,Myanmar,775,Asia and Oceania,successful
+1962-03-28,1962,Argentina,160,Americas,successful
+1962-03-28,1962,Syria,652,Middle East,successful
+1962-05-04,1962,Venezuela,101,Americas,failed
+1962-06-02,1962,Venezuela,101,Americas,failed
+1962-07-18,1962,Peru,135,Americas,successful
+1962-08-08,1962,Argentina,160,Americas,failed
+1962-09-19,1962,Argentina,160,Americas,failed
+1962-09-27,1962,Yemen Arab Republic; N. Yemen,678,Middle East,successful
+1962-11-25,1962,Guatemala,90,Americas,failed
+1962-12-17,1962,Senegal,433,Africa,failed
+1963-01-13,1963,Togo,461,Africa,successful
+1963-02-08,1963,Iraq,645,Middle East,successful
+1963-03-03,1963,Peru,135,Americas,successful
+1963-03-08,1963,Syria,652,Middle East,successful
+1963-03-30,1963,Guatemala,90,Americas,successful
+1963-04-02,1963,Argentina,160,Americas,failed
+1963-05-20,1963,Turkey,640,Middle East,failed
+1963-07-11,1963,Ecuador,130,Americas,successful
+1963-07-18,1963,Syria,652,Middle East,failed
+1963-08-15,1963,Congo,484,Africa,successful
+1963-09-12,1963,Brazil,140,Americas,failed
+1963-09-25,1963,Dominican Republic,42,Americas,successful
+1963-10-03,1963,Honduras,91,Americas,successful
+1963-10-28,1963,Benin,434,Africa,successful
+1963-11-01,1963,Republic of Vietnam,817,Asia and Oceania,successful
+1963-11-18,1963,Iraq,645,Middle East,successful
+1964-01-30,1964,Republic of Vietnam,817,Asia and Oceania,successful
+1964-02-17,1964,Gabon,481,Africa,failed
+1964-03-30,1964,Brazil,140,Americas,successful
+1964-04-01,1964,Brazil,140,Americas,successful
+1964-04-19,1964,Laos,812,Asia and Oceania,successful
+1964-06-30,1964,Algeria,615,Africa,failed
+1964-09-13,1964,Republic of Vietnam,817,Asia and Oceania,failed
+1964-11-03,1964,Bolivia,145,Americas,successful
+1965-01-27,1965,Republic of Vietnam,817,Asia and Oceania,successful
+1965-01-31,1965,Laos,812,Asia and Oceania,failed
+1965-02-19,1965,Republic of Vietnam,817,Asia and Oceania,failed
+1965-03-28,1965,Laos,812,Asia and Oceania,failed
+1965-04-16,1965,Laos,812,Asia and Oceania,failed
+1965-04-25,1965,Dominican Republic,42,Americas,successful
+1965-06-11,1965,Republic of Vietnam,817,Asia and Oceania,successful
+1965-06-19,1965,Algeria,615,Africa,successful
+1965-09-16,1965,Iraq,645,Middle East,failed
+1965-10-01,1965,Indonesia,850,Asia and Oceania,failed
+1965-10-18,1965,Burundi,516,Africa,failed
+1965-11-22,1965,Dominican Republic,42,Americas,failed
+1965-11-25,1965,Democratic Republic of the Congo,490,Africa,successful
+1965-11-29,1965,Benin,434,Africa,successful
+1965-12-22,1965,Benin,434,Africa,successful
+1966-01-01,1966,Central African Republic,482,Africa,successful
+1966-01-03,1966,Burkina Faso,439,Africa,successful
+1966-01-15,1966,Nigeria,475,Africa,successful
+1966-02-23,1966,Syria,652,Middle East,successful
+1966-02-24,1966,Ghana,452,Africa,successful
+1966-03-12,1966,Indonesia,850,Asia and Oceania,successful
+1966-03-29,1966,Ecuador,130,Americas,successful
+1966-06-27,1966,Congo,484,Africa,failed
+1966-06-28,1966,Argentina,160,Americas,successful
+1966-06-30,1966,Iraq,645,Middle East,failed
+1966-07-08,1966,Burundi,516,Africa,successful
+1966-07-29,1966,Nigeria,475,Africa,successful
+1966-09-08,1966,Syria,652,Middle East,failed
+1966-10-21,1966,Laos,812,Asia and Oceania,failed
+1966-10-30,1966,Venezuela,101,Americas,failed
+1966-11-28,1966,Burundi,516,Africa,successful
+1966-12-18,1966,Sudan,625,Africa,failed
+1966-12-28,1966,Sudan,625,Africa,failed
+1967-01-13,1967,Togo,461,Africa,successful
+1967-03-21,1967,Sierra Leone,451,Africa,failed
+1967-03-23,1967,Sierra Leone,451,Africa,successful
+1967-04-17,1967,Ghana,452,Africa,failed
+1967-04-21,1967,Greece,350,Europe,successful
+1967-11-04,1967,Yemen Arab Republic; N. Yemen,678,Middle East,successful
+1967-12-13,1967,Greece,350,Europe,failed
+1967-12-14,1967,Algeria,615,Africa,failed
+1967-12-17,1967,Benin,434,Africa,successful
+1968-03-20,1968,Yemen People's Republic; S. Yemen,680,Middle East,failed
+1968-04-18,1968,Sierra Leone,451,Africa,successful
+1968-07-17,1968,Iraq,645,Middle East,successful
+1968-08-03,1968,Congo,484,Africa,failed
+1968-08-11,1968,Syria,652,Middle East,failed
+1968-08-31,1968,Yemen People's Republic; S. Yemen,680,Middle East,failed
+1968-09-04,1968,Congo,484,Africa,successful
+1968-10-03,1968,Peru,135,Americas,successful
+1968-10-12,1968,Panama,95,Americas,successful
+1968-11-19,1968,Mali,432,Africa,successful
+1969-03-01,1969,Syria,652,Middle East,successful
+1969-03-05,1969,Equatorial Guinea,411,Africa,failed
+1969-05-25,1969,Sudan,625,Africa,successful
+1969-08-31,1969,Brazil,140,Americas,successful
+1969-09-01,1969,Libya,620,Africa,successful
+1969-09-26,1969,Bolivia,145,Americas,successful
+1969-10-21,1969,Somalia,520,Africa,successful
+1969-11-08,1969,Congo,484,Africa,failed
+1969-12-10,1969,Benin,434,Africa,successful
+1969-12-14,1969,Panama,95,Americas,failed
+1970-01-20,1970,Iraq,645,Middle East,failed
+1970-03-18,1970,Cambodia,811,Asia and Oceania,successful
+1970-03-22,1970,Congo,484,Africa,failed
+1970-04-24,1970,Haiti,41,Americas,failed
+1970-06-08,1970,Argentina,160,Americas,successful
+1970-07-26,1970,Oman,698,Middle East,successful
+1970-10-06,1970,Bolivia,145,Americas,successful
+1970-11-13,1970,Syria,652,Middle East,successful
+1971-01-10,1971,Bolivia,145,Americas,failed
+1971-01-25,1971,Uganda,500,Africa,successful
+1971-03-12,1971,Turkey,640,Middle East,successful
+1971-03-22,1971,Argentina,160,Americas,successful
+1971-03-23,1971,Sierra Leone,451,Africa,failed
+1971-07-10,1971,Morocco,600,Africa,failed
+1971-07-19,1971,Sudan,625,Africa,failed
+1971-08-22,1971,Bolivia,145,Americas,successful
+1971-10-08,1971,Argentina,160,Americas,failed
+1971-12-19,1971,Pakistan,770,Asia and Oceania,successful
+1972-01-13,1972,Ghana,452,Africa,successful
+1972-01-25,1972,United Arab Emirates,696,Middle East,failed
+1972-02-15,1972,Ecuador,130,Americas,successful
+1972-02-22,1972,Congo,484,Africa,failed
+1972-02-22,1972,Qatar,694,Middle East,successful
+1972-02-23,1972,Benin,434,Africa,failed
+1972-03-25,1972,El Salvador,92,Americas,failed
+1972-08-16,1972,Morocco,600,Africa,failed
+1972-10-26,1972,Benin,434,Africa,successful
+1972-12-04,1972,Honduras,91,Americas,successful
+1973-02-10,1973,Uruguay,165,Americas,successful
+1973-06-29,1973,Chile,155,Americas,failed
+1973-06-30,1973,Iraq,645,Middle East,failed
+1973-07-05,1973,Rwanda,517,Africa,successful
+1973-07-17,1973,Afghanistan,700,Asia and Oceania,successful
+1973-08-20,1973,Laos,812,Asia and Oceania,failed
+1973-09-11,1973,Chile,155,Americas,successful
+1973-11-25,1973,Greece,350,Europe,successful
+1974-02-08,1974,Burkina Faso,439,Africa,successful
+1974-03-23,1974,Uganda,500,Africa,failed
+1974-04-15,1974,Niger,436,Africa,successful
+1974-04-25,1974,Portugal,235,Europe,successful
+1974-06-05,1974,Bolivia,145,Americas,failed
+1974-06-13,1974,Yemen Arab Republic; N. Yemen,678,Middle East,successful
+1974-07-15,1974,Cyprus,352,Europe,successful
+1974-09-12,1974,Ethiopia,530,Africa,successful
+1974-11-11,1974,Uganda,500,Africa,failed
+1974-12-31,1974,Madagascar,580,Africa,failed
+1975-01-21,1975,Benin,434,Africa,failed
+1975-03-11,1975,Portugal,235,Europe,failed
+1975-04-13,1975,Chad,483,Africa,successful
+1975-04-22,1975,Honduras,91,Americas,successful
+1975-07-29,1975,Nigeria,475,Africa,successful
+1975-08-03,1975,Comoros,581,Africa,successful
+1975-08-05,1975,Libya,620,Africa,failed
+1975-08-15,1975,Bangladesh,771,Asia and Oceania,successful
+1975-08-29,1975,Peru,135,Americas,successful
+1975-09-01,1975,Ecuador,130,Americas,failed
+1975-09-05,1975,Sudan,625,Africa,failed
+1975-11-07,1975,Bangladesh,771,Asia and Oceania,successful
+1975-11-25,1975,Portugal,235,Europe,failed
+1975-12-17,1975,Mozambique,541,Africa,failed
+1975-12-18,1975,Argentina,160,Americas,failed
+1975-12-23,1975,Argentina,160,Americas,failed
+1976-01-11,1976,Ecuador,130,Americas,successful
+1976-02-05,1976,Central African Republic,482,Africa,failed
+1976-02-13,1976,Nigeria,475,Africa,failed
+1976-03-12,1976,Lebanon,660,Middle East,failed
+1976-03-15,1976,Niger,436,Africa,failed
+1976-03-24,1976,Argentina,160,Americas,successful
+1976-06-12,1976,Uruguay,165,Americas,successful
+1976-07-02,1976,Myanmar,775,Asia and Oceania,failed
+1976-07-02,1976,Sudan,625,Africa,failed
+1976-10-06,1976,Thailand,800,Asia and Oceania,successful
+1976-11-01,1976,Burundi,516,Africa,successful
+1977-02-03,1977,Ethiopia,530,Africa,successful
+1977-02-03,1977,Sudan,625,Africa,failed
+1977-03-26,1977,Thailand,800,Asia and Oceania,failed
+1977-04-01,1977,Chad,483,Africa,failed
+1977-05-27,1977,Angola,540,Africa,failed
+1977-06-05,1977,Seychelles,591,Africa,successful
+1977-07-05,1977,Pakistan,770,Asia and Oceania,successful
+1977-10-02,1977,Bangladesh,771,Asia and Oceania,failed
+1977-10-20,1977,Thailand,800,Asia and Oceania,successful
+1977-10-21,1977,Honduras,91,Americas,failed
+1978-02-15,1978,Mali,432,Africa,failed
+1978-04-09,1978,Somalia,520,Africa,failed
+1978-04-27,1978,Afghanistan,700,Asia and Oceania,successful
+1978-05-12,1978,Comoros,581,Africa,successful
+1978-05-15,1978,Cambodia,811,Asia and Oceania,failed
+1978-06-26,1978,Yemen People's Republic; S. Yemen,680,Middle East,successful
+1978-07-05,1978,Ghana,452,Africa,successful
+1978-07-10,1978,Mauritania,435,Africa,successful
+1978-07-21,1978,Bolivia,145,Americas,successful
+1978-08-07,1978,Honduras,91,Americas,successful
+1978-10-15,1978,Yemen Arab Republic; N. Yemen,678,Middle East,failed
+1978-11-24,1978,Bolivia,145,Americas,successful
+1979-03-13,1979,Grenada,55,Americas,successful
+1979-05-15,1979,Ghana,452,Africa,failed
+1979-06-04,1979,Ghana,452,Africa,successful
+1979-08-03,1979,Equatorial Guinea,411,Africa,successful
+1979-10-11,1979,Bolivia,145,Americas,failed
+1979-10-15,1979,El Salvador,92,Americas,successful
+1979-11-01,1979,Bolivia,145,Americas,successful
+1980-01-04,1980,Mauritania,435,Africa,successful
+1980-02-25,1980,Suriname,115,Americas,successful
+1980-04-12,1980,Liberia,450,Africa,successful
+1980-05-11,1980,Uganda,500,Africa,successful
+1980-07-17,1980,Bolivia,145,Americas,successful
+1980-08-15,1980,Suriname,115,Americas,successful
+1980-09-10,1980,Turkey,640,Middle East,successful
+1980-10-16,1980,Zambia,551,Africa,failed
+1980-11-15,1980,Guinea-Bissau,404,Africa,successful
+1980-11-25,1980,Burkina Faso,439,Africa,successful
+1981-02-23,1981,Spain,230,Europe,failed
+1981-04-01,1981,Thailand,800,Asia and Oceania,failed
+1981-05-15,1981,Bolivia,145,Americas,failed
+1981-05-25,1981,Bolivia,145,Americas,failed
+1981-05-30,1981,Bangladesh,771,Asia and Oceania,failed
+1981-06-27,1981,Bolivia,145,Americas,failed
+1981-07-29,1981,Gambia,420,Africa,failed
+1981-08-03,1981,Bolivia,145,Americas,successful
+1981-09-01,1981,Central African Republic,482,Africa,successful
+1981-12-19,1981,Dominica,54,Americas,failed
+1981-12-31,1981,Ghana,452,Africa,successful
+1982-01-31,1982,Syria,652,Middle East,failed
+1982-02-06,1982,Mauritania,435,Africa,failed
+1982-03-23,1982,Guatemala,90,Americas,successful
+1982-03-24,1982,Bangladesh,771,Asia and Oceania,successful
+1982-08-01,1982,Kenya,501,Africa,failed
+1982-11-07,1982,Burkina Faso,439,Africa,successful
+1982-11-23,1982,Ghana,452,Africa,failed
+1983-06-19,1983,Ghana,452,Africa,failed
+1983-08-04,1983,Burkina Faso,439,Africa,successful
+1983-08-08,1983,Guatemala,90,Americas,successful
+1983-08-10,1983,Swaziland,572,Africa,successful
+1983-10-05,1983,Niger,436,Africa,failed
+1983-10-14,1983,Grenada,55,Americas,successful
+1983-12-31,1983,Nigeria,475,Africa,successful
+1984-03-23,1984,Ghana,452,Africa,failed
+1984-04-03,1984,Guinea,438,Africa,successful
+1984-04-06,1984,Cameroon,471,Africa,failed
+1984-06-30,1984,Bolivia,145,Americas,failed
+1984-12-12,1984,Mauritania,435,Africa,successful
+1985-03-08,1985,Comoros,581,Africa,failed
+1985-04-01,1985,Liberia,450,Africa,failed
+1985-04-06,1985,Sudan,625,Africa,successful
+1985-07-04,1985,Guinea,438,Africa,failed
+1985-07-27,1985,Uganda,500,Africa,successful
+1985-08-27,1985,Nigeria,475,Africa,successful
+1985-09-09,1985,Thailand,800,Asia and Oceania,failed
+1985-11-12,1985,Liberia,450,Africa,failed
+1986-01-13,1986,Yemen People's Republic; S. Yemen,680,Middle East,successful
+1986-01-20,1986,Lesotho,570,Africa,successful
+1986-02-07,1986,Haiti,41,Americas,successful
+1986-03-08,1986,Ecuador,130,Americas,failed
+1986-07-06,1986,Philippines,840,Asia and Oceania,failed
+1987-01-27,1987,Philippines,840,Asia and Oceania,failed
+1987-03-23,1987,Sierra Leone,451,Africa,failed
+1987-05-14,1987,Fiji,950,Asia and Oceania,successful
+1987-06-16,1987,United Arab Emirates,696,Middle East,failed
+1987-08-27,1987,Philippines,840,Asia and Oceania,failed
+1987-09-03,1987,Burundi,516,Africa,successful
+1987-10-15,1987,Burkina Faso,439,Africa,successful
+1987-11-07,1987,Tunisia,616,Africa,successful
+1987-11-30,1987,Comoros,581,Africa,failed
+1988-03-16,1988,Panama,95,Americas,failed
+1988-05-11,1988,Guatemala,90,Americas,failed
+1988-06-20,1988,Haiti,41,Americas,successful
+1988-09-18,1988,Haiti,41,Americas,successful
+1988-09-18,1988,Myanmar,775,Asia and Oceania,successful
+1988-12-02,1988,Argentina,160,Americas,failed
+1989-02-03,1989,Paraguay,150,Americas,successful
+1989-04-01,1989,Chad,483,Africa,failed
+1989-04-02,1989,Haiti,41,Americas,failed
+1989-04-05,1989,Haiti,41,Americas,failed
+1989-05-09,1989,Guatemala,90,Americas,failed
+1989-05-16,1989,Ethiopia,530,Africa,failed
+1989-06-30,1989,Sudan,625,Africa,successful
+1989-10-03,1989,Panama,95,Americas,failed
+1989-11-26,1989,Comoros,581,Africa,successful
+1989-12-01,1989,Philippines,840,Asia and Oceania,failed
+1990-03-07,1990,Afghanistan,700,Asia and Oceania,failed
+1990-03-14,1990,Papua New Guinea,910,Asia and Oceania,failed
+1990-04-22,1990,Nigeria,475,Africa,failed
+1990-06-30,1990,Zambia,551,Africa,failed
+1990-10-04,1990,Philippines,840,Asia and Oceania,failed
+1991-01-07,1991,Haiti,41,Americas,failed
+1991-02-23,1991,Thailand,800,Asia and Oceania,successful
+1991-03-26,1991,Mali,432,Africa,successful
+1991-04-30,1991,Lesotho,570,Africa,successful
+1991-07-14,1991,Mali,432,Africa,failed
+1991-08-03,1991,Comoros,581,Africa,failed
+1991-08-21,1991,Russia,365,Europe,failed
+1991-09-23,1991,Iraq,645,Middle East,failed
+1991-09-30,1991,Haiti,41,Americas,successful
+1991-10-01,1991,Togo,461,Africa,failed
+1991-10-07,1991,Togo,461,Africa,failed
+1991-10-13,1991,Chad,483,Africa,failed
+1991-11-28,1991,Togo,461,Africa,failed
+1991-12-15,1991,Togo,461,Africa,failed
+1992-01-11,1992,Algeria,615,Africa,successful
+1992-02-04,1992,Venezuela,101,Americas,failed
+1992-04-15,1992,Afghanistan,700,Asia and Oceania,successful
+1992-04-30,1992,Sierra Leone,451,Africa,successful
+1992-06-15,1992,Iraq,645,Middle East,failed
+1992-07-29,1992,Madagascar,580,Africa,failed
+1992-09-26,1992,Comoros,581,Africa,failed
+1992-11-13,1992,Peru,135,Americas,failed
+1992-11-27,1992,Venezuela,101,Americas,failed
+1992-12-29,1992,Sierra Leone,451,Africa,failed
+1993-01-27,1993,Chad,483,Africa,failed
+1993-07-03,1993,Burundi,516,Africa,failed
+1993-10-21,1993,Burundi,516,Africa,failed
+1993-10-23,1993,Libya,620,Africa,failed
+1993-11-17,1993,Nigeria,475,Africa,successful
+1994-04-07,1994,Rwanda,517,Africa,successful
+1994-07-23,1994,Gambia,420,Africa,successful
+1994-08-17,1994,Lesotho,570,Africa,successful
+1994-09-15,1994,Liberia,450,Africa,failed
+1994-10-04,1994,Azerbaijan,373,Europe,failed
+1994-11-11,1994,Gambia,420,Africa,failed
+1995-03-13,1995,Azerbaijan,373,Europe,failed
+1995-06-15,1995,Iraq,645,Middle East,failed
+1995-06-27,1995,Qatar,694,Middle East,successful
+1995-08-15,1995,Sao Tome and Principe,403,Africa,failed
+1995-10-02,1995,Sierra Leone,451,Africa,failed
+1996-01-16,1996,Sierra Leone,451,Africa,successful
+1996-01-27,1996,Niger,436,Africa,successful
+1996-02-03,1996,Guinea,438,Africa,failed
+1996-02-20,1996,Qatar,694,Middle East,failed
+1996-05-20,1996,Bangladesh,771,Asia and Oceania,failed
+1996-07-25,1996,Burundi,516,Africa,successful
+1997-05-25,1997,Sierra Leone,451,Africa,successful
+1997-07-05,1997,Cambodia,811,Asia and Oceania,successful
+1997-10-28,1997,Zambia,551,Africa,failed
+1998-06-07,1998,Guinea-Bissau,404,Africa,failed
+1999-04-09,1999,Niger,436,Africa,successful
+1999-04-30,1999,Comoros,581,Africa,successful
+1999-05-07,1999,Guinea-Bissau,404,Africa,successful
+1999-07-30,1999,Honduras,91,Americas,failed
+1999-10-12,1999,Pakistan,770,Asia and Oceania,successful
+1999-12-24,1999,Ivory Coast,437,Africa,successful
+2000-01-21,2000,Ecuador,130,Americas,failed
+2000-03-21,2000,Comoros,581,Africa,failed
+2000-05-18,2000,Paraguay,150,Americas,failed
+2000-05-29,2000,Fiji,950,Asia and Oceania,successful
+2000-09-18,2000,Ivory Coast,437,Africa,failed
+2000-10-30,2000,Peru,135,Americas,failed
+2000-11-23,2000,Guinea-Bissau,404,Africa,failed
+2000-12-07,2000,Djibouti,522,Africa,failed
+2001-01-06,2001,Ivory Coast,437,Africa,failed
+2001-04-18,2001,Burundi,516,Africa,failed
+2001-05-28,2001,Central African Republic,482,Africa,failed
+2001-07-22,2001,Burundi,516,Africa,failed
+2002-04-12,2002,Venezuela,101,Americas,failed
+2002-09-19,2002,Ivory Coast,437,Africa,failed
+2003-03-15,2003,Central African Republic,482,Africa,successful
+2003-06-08,2003,Mauritania,435,Africa,failed
+2003-07-16,2003,Sao Tome and Principe,403,Africa,successful
+2003-09-14,2003,Guinea-Bissau,404,Africa,successful
+2004-03-28,2004,Democratic Republic of the Congo,490,Africa,failed
+2004-06-11,2004,Democratic Republic of the Congo,490,Africa,failed
+2005-02-05,2005,Togo,461,Africa,successful
+2005-08-03,2005,Mauritania,435,Africa,successful
+2006-03-13,2006,Chad,483,Africa,failed
+2006-09-19,2006,Thailand,800,Asia and Oceania,successful
+2006-12-05,2006,Fiji,950,Asia and Oceania,successful
+2008-08-06,2008,Mauritania,435,Africa,successful
+2008-11-23,2008,Guinea-Bissau,404,Africa,failed
+2008-12-23,2008,Guinea,438,Africa,successful
+2009-03-17,2009,Madagascar,580,Africa,successful
+2009-06-28,2009,Honduras,91,Americas,successful
+2010-02-18,2010,Niger,436,Africa,successful
+2010-04-01,2010,Guinea-Bissau,404,Africa,failed
+2010-11-17,2010,Madagascar,580,Africa,failed
+2011-02-11,2011,Egypt,651,Middle East,successful
+2011-07-19,2011,Guinea,438,Africa,failed
+2012-01-26,2012,Papua New Guinea,910,Asia and Oceania,failed
+2012-02-07,2012,Maldives,781,Asia and Oceania,successful
+2012-03-22,2012,Mali,432,Africa,successful
+2012-04-12,2012,Guinea-Bissau,404,Africa,successful
+2012-05-01,2012,Mali,432,Africa,failed
+2012-11-22,2012,Sudan,625,Africa,failed
+2013-07-03,2013,Egypt,651,Middle East,successful
+2014-02-22,2014,Ukraine,369,Europe,successful
+2014-05-22,2014,Thailand,800,Asia and Oceania,successful
+2014-08-30,2014,Lesotho,570,Africa,failed
+2014-10-30,2014,Burkina Faso,439,Africa,successful
+2015-05-13,2015,Burundi,516,Africa,failed
+2015-09-17,2015,Burkina Faso,439,Africa,failed
+2016-07-15,2016,Turkey,640,Middle East,failed
+2017-11-15,2017,Zimbabwe,552,Africa,successful
+2019-01-07,2019,Gabon,481,Africa,failed
+2019-04-11,2019,Sudan,625,Africa,successful
+2020-08-18,2020,Mali,432,Africa,successful
+2021-02-01,2021,Myanmar,775,Asia and Oceania,successful
+2021-03-31,2021,Niger,436,Africa,failed
+2021-04-20,2021,Chad,483,Africa,successful
+2021-05-21,2021,Mali,432,Africa,successful
+2021-09-05,2021,Guinea,438,Africa,successful
+2021-09-21,2021,Sudan,625,Africa,failed
+2021-10-25,2021,Sudan,625,Africa,successful
+2022-01-23,2022,Burkina Faso,439,Africa,successful
+2022-02-01,2022,Guinea-Bissau,404,Africa,failed
+2022-09-30,2022,Burkina Faso,439,Africa,successful
+2022-11-25,2022,Sao Tome and Principe,403,Africa,failed
+2023-04-15,2023,Sudan,625,Africa,failed
+2023-07-26,2023,Niger,436,Africa,successful
+2023-08-30,2023,Gabon,481,Africa,successful
+2024-06-26,2024,Bolivia,145,Americas,failed
+2024-08-05,2024,Bangladesh,771,Asia and Oceania,successful
+2025-10-12,2025,Madagascar,580,Africa,successful
+2025-11-26,2025,Guinea-Bissau,404,Africa,successful
+2025-12-07,2025,Benin,434,Africa,failed
+2026-08-29,2026,Niger,436,Africa,failed
