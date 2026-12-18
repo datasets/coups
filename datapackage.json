@@ -44,7 +44,7 @@
   },
   "resources": [
     {
-      "name": "coups",
+      "name": "attempts",
       "path": "data/coups.csv",
       "title": "Every coup attempt, one row per attempt",
       "mediatype": "text/csv",
@@ -144,7 +144,7 @@
       "title": "The 2020s have already had 13 successful coups, more than the whole of the 2010s",
       "description": "Coup attempts worldwide by decade, successful and failed, 1950s to the 2020s (2020s: January 2020 to August 2026).",
       "resources": [
-        "coups"
+        "attempts"
       ],
       "specType": "vega-lite",
       "spec": {
