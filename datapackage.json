@@ -185,7 +185,8 @@
             "type": "ordinal",
             "axis": {
               "title": null,
-              "labelAngle": 0
+              "labelAngle": 0,
+              "labelOverlap": true
             }
           },
           "y": {
@@ -212,6 +213,10 @@
                 "#b91c1c",
                 "#d1d5db"
               ]
+            },
+            "legend": {
+              "orient": "top",
+              "title": null
             }
           },
           "order": {
