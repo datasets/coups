@@ -186,7 +186,9 @@
             "axis": {
               "title": null,
               "labelAngle": 0,
-              "labelOverlap": true
+              "labelFontSize": {
+                "expr": "width < 400 ? 9 : 11"
+              }
             }
           },
           "y": {
