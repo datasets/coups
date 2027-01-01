@@ -1,7 +1,7 @@
 {
   "name": "coups",
-  "title": "Coups d'État Worldwide since 1950: Every Attempt, Successful and Failed",
-  "description": "Every coup attempt in the world since 1950, about 500, with date, country and whether it succeeded, from Jonathan Powell and Clayton Thyne's widely used list. Successful coups had become rare after the Cold War, but the 2020s have already seen 13, more than in the whole of the 2010s, and 11 of them were in Africa.",
+  "title": "List of coups since 1950: every attempt, successful or failed",
+  "description": "Every coup and coup attempt in the world from 1950 to August 2026: about 500, half of them successful. Bolivia has had the most, 24, then Argentina with 20. Date, country and outcome, from Jonathan Powell and Clayton Thyne's list. The 2020s have already seen 13 successful coups, 11 of them in Africa.",
   "status": "structured",
   "version": "2026.12.0",
   "keywords": [

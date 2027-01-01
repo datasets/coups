@@ -1,4 +1,4 @@
-Successful coups are rising again. After falling from about seven successful coups a year in the 1960s to about one a year in the 2010s, the 2020s have already seen 13 successful coups, more than in the whole of the 2010s (11). Eleven of the 13 were in Africa: Mali twice, Burkina Faso twice, Guinea, Niger, Chad, Gabon, Sudan, Madagascar and Guinea-Bissau. This dataset lists every coup attempt since 1950, about 500, with its date, country and whether it succeeded, from Jonathan Powell and Clayton Thyne's widely used list.
+There have been about 500 coup attempts in the world since 1950, and half of them succeeded. Bolivia has had the most, 24, followed by Argentina with 20 and Sudan with 17. This dataset lists every one, with its date, country and whether it succeeded, from Jonathan Powell and Clayton Thyne's widely used list. Successful coups are rising again: the 2020s have already seen 13, more than in the whole of the 2010s (11). Eleven of the 13 were in Africa: Mali twice, Burkina Faso twice, Guinea, Niger, Chad, Gabon, Sudan, Madagascar and Guinea-Bissau.
 
 ## What stands out
 
